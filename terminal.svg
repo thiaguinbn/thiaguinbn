@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="178" viewBox="0 0 900 178" role="img" aria-labelledby="title desc">
+  <title id="title">Meu foco em IA e dados</title>
+  <desc id="desc">Terminal com quatro linhas sobre avaliação de IA, integração de APIs, automação e análise de dados. Um cursor pisca.</desc>
+  <rect x="1" y="1" width="898" height="176" rx="14" fill="#0D1117" stroke="#26324D"/>
+  <path d="M1 38H899" stroke="#26324D"/>
+  <circle cx="23" cy="20" r="5" fill="#FB7185"/><circle cx="42" cy="20" r="5" fill="#FBBF24"/><circle cx="61" cy="20" r="5" fill="#34D399"/>
+  <text x="84" y="24" font-size="12" font-family="monospace" fill="#94A3B8">thiaguinbn / workspace</text>
+  <g font-family="monospace" font-size="15">
+    <text x="25" y="67" fill="#7DD3FC">$ focus --area applied-ai</text>
+    <text x="25" y="95" fill="#CBD5E1">&gt; Avaliar respostas de IA e melhorar prompts</text>
+    <text x="25" y="120" fill="#CBD5E1">&gt; Conectar APIs e automatizar o atendimento</text>
+    <text x="25" y="145" fill="#CBD5E1">&gt; Explorar dados e comunicar resultados com Python</text>
+  </g>
+  <rect x="497" y="134" width="9" height="15" fill="#A78BFA"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.49;.5;1" dur="1.2s" repeatCount="indefinite"/></rect>
+  <path d="M25 163H875" stroke="#26324D"/>
+  <path d="M25 163H100" stroke="#38BDF8" stroke-width="2"><animate attributeName="d" values="M25 163H100;M800 163H875;M25 163H100" dur="9s" repeatCount="indefinite"/></path>
+</svg>

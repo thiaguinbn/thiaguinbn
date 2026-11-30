@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="170" viewBox="0 0 1000 170" role="img" aria-labelledby="title desc">
+  <title id="title">Atividade pública no GitHub</title>
+  <desc id="desc">Aguardando primeira sincronização das métricas públicas.</desc>
+  <rect x="1" y="1" width="998" height="168" rx="18" fill="#0D1117" stroke="#26324D"/>
+  <text x="30" y="44" fill="#F1F5F9" font-family="Arial,sans-serif" font-size="22" font-weight="bold">Construindo em público</text>
+  <text x="30" y="80" fill="#94A3B8" font-family="Arial,sans-serif" font-size="15">Aguardando primeira sincronização com o GitHub.</text>
+  <text x="30" y="110" fill="#94A3B8" font-family="Arial,sans-serif" font-size="12">Repositórios · linguagens · calendário de contribuições</text>
+  <circle cx="950" cy="40" r="5" fill="#38BDF8"><animate attributeName="opacity" values="1;.25;1" dur="3s" repeatCount="indefinite"/></circle>
+</svg>
