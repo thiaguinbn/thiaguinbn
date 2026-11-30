@@ -37,8 +37,9 @@ Sou Thiago Barbosa Nepomuceno. Meu interesse está no encontro entre **inteligê
   <img src="https://img.shields.io/badge/Flask-0D1117?style=for-the-badge&amp;logo=flask&amp;logoColor=E2E8F0" alt="Flask" />
   <img src="https://img.shields.io/badge/n8n-0D1117?style=for-the-badge&amp;logo=n8n&amp;logoColor=F472B6" alt="n8n" />
   <img src="https://img.shields.io/badge/REST_APIs-0D1117?style=for-the-badge&amp;logo=fastapi&amp;logoColor=2DD4BF" alt="APIs REST" />
-  <img src="https://img.shields.io/badge/Git-0D1117?style=for-the-badge&amp;logo=git&amp;logoColor=FB923C" alt="Git" />
-  <img src="https://img.shields.io/badge/Power_BI-0D1117?style=for-the-badge&amp;logoColor=FACC15" alt="Power BI" />
+  <img src="https://img.shields.io/badge/Git-0D1117?style=for-the-badge&amp;logo=git&amp;logoColor=FB923C" alt="Git" />  <img src="https://img.shields.io/badge/FastAPI-0D1117?style=for-the-badge&amp;logo=fastapi&amp;logoColor=009688" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Langfuse-0D1117?style=for-the-badge&amp;logoColor=A78BFA" alt="Langfuse" />
+  <img src="https://img.shields.io/badge/Postman-0D1117?style=for-the-badge&amp;logo=postman&amp;logoColor=FF6C37" alt="Postman" />
 </p>
 
 **No dia a dia:** engenharia de prompts · avaliação de respostas · atendimento com IA · automação de processos · análise exploratória de dados.
