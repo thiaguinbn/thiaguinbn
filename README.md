@@ -1,50 +1,20 @@
 <p align="center">
-  <img src="./banner.svg?v=2" width="100%" alt="Thiago Barbosa — caderno de projetos em inteligência artificial, dados e automação. Um gráfico ganha forma no canto da página." />
+  <img src="./eu-faco-acontecer.svg" width="100%" alt="EU FAÇO ACONTECER — Thiago Barbosa. IA, dados e automação." />
 </p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/thiaguinbn/">LinkedIn</a> &nbsp; / &nbsp;
-  <a href="https://github.com/thiaguinbn?tab=repositories">Repositórios</a>
-</p>
+**Sou o Thiago. IA, dados e automação.**
 
-Estudo **Ciência de Dados na UNIFEI**, trabalho como **estagiário em IA e CX** e sou cofundador da **Nexus**.
+Meu jeito de aprender é construir. Testo, erro, ajusto e coloco para rodar.
 
-No estágio, testo respostas de assistentes e ajusto prompts a partir dos erros que encontro. Na Nexus, trabalho com automação de atendimento e integrações. Por aqui, registro os projetos e os estudos que faço no caminho para **Engenharia de IA e Dados**.
+Estudo **Ciência de Dados na UNIFEI**, sou **estagiário em IA e CX** e cofundador da **Nexus**. Quero seguir em **Engenharia de IA e Dados**. Os projetos aqui mostram esse caminho na prática.
 
-## Do arquivo à análise
+[LinkedIn](https://www.linkedin.com/in/thiaguinbn/) · [Meus repositórios](https://github.com/thiaguinbn?tab=repositories)
 
-<p align="center">
-  <img src="./data-pipeline.svg" width="100%" alt="Pipeline animado: arquivos CSV seguem pelas etapas de organizar com pandas, explorar com Python e visualizar com Matplotlib." />
-</p>
+## Onde eu coloco a mão
 
-Pratico análise exploratória com **Python, pandas, NumPy e Matplotlib**. Também tenho experiência de pesquisa com dados eleitorais do TSE.
-
-## Da resposta ao próximo teste
-
-<p align="center">
-  <img src="./llm-review.svg" width="100%" alt="Ciclo animado de avaliação de IA: observar, comparar, ajustar e testar. Uma mensagem de exemplo passa por contexto, conteúdo e tom, com referência ao Langfuse." />
-</p>
-
-Meu foco em IA está em **avaliação de respostas, engenharia de prompts, intenção e contexto**. Nos estudos, estou aprofundando avaliação de LLMs, fundamentos de RAG e engenharia de dados.
-
-## Ferramentas que uso
-
-<p align="center">
-  <img src="./api-map.svg" width="100%" alt="Mapa animado de ferramentas: um pequeno trem liga Postman, FastAPI, n8n e integrações, enquanto outra rota conecta Langfuse e LLMs. Rotas ilustrativas." />
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/Python-0D1117?style=for-the-badge&amp;logo=python&amp;logoColor=60A5FA" alt="Python" />
-  <img src="https://img.shields.io/badge/pandas-0D1117?style=for-the-badge&amp;logo=pandas&amp;logoColor=A78BFA" alt="pandas" />
-  <img src="https://img.shields.io/badge/NumPy-0D1117?style=for-the-badge&amp;logo=numpy&amp;logoColor=60A5FA" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Matplotlib-0D1117?style=for-the-badge&amp;logoColor=A78BFA" alt="Matplotlib" />
-  <img src="https://img.shields.io/badge/Flask-0D1117?style=for-the-badge&amp;logo=flask&amp;logoColor=E2E8F0" alt="Flask" />
-  <img src="https://img.shields.io/badge/n8n-0D1117?style=for-the-badge&amp;logo=n8n&amp;logoColor=F472B6" alt="n8n" />
-  <img src="https://img.shields.io/badge/REST_APIs-0D1117?style=for-the-badge&amp;logo=fastapi&amp;logoColor=2DD4BF" alt="APIs REST" />
-  <img src="https://img.shields.io/badge/Git-0D1117?style=for-the-badge&amp;logo=git&amp;logoColor=FB923C" alt="Git" />  <img src="https://img.shields.io/badge/FastAPI-0D1117?style=for-the-badge&amp;logo=fastapi&amp;logoColor=009688" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/Langfuse-0D1117?style=for-the-badge&amp;logoColor=A78BFA" alt="Langfuse" />
-  <img src="https://img.shields.io/badge/Postman-0D1117?style=for-the-badge&amp;logo=postman&amp;logoColor=FF6C37" alt="Postman" />
-</p>
+- **IA:** testo respostas de assistentes, investigo os erros e ajusto prompts, contexto e tom.
+- **Automação:** conecto APIs e monto fluxos de atendimento com n8n na Nexus.
+- **Dados:** uso Python e estudo análise exploratória. Também tenho experiência de pesquisa com dados eleitorais do TSE.
 
 ## Projetos em destaque
 
@@ -65,12 +35,35 @@ Os projetos introdutórios usam bases fictícias e foram desenvolvidos com assis
 
 </details>
 
-## Registro de bordo
+## Ferramentas que uso
 
-<p align="center">
-  <img src="./metrics.svg?v=2" width="100%" alt="Métricas públicas do GitHub: repositórios, estrelas, seguidores, calendário de contribuições e linguagens. Data de atualização no cartão." />
+<p>
+  <img src="https://img.shields.io/badge/Python-0D1117?style=for-the-badge&amp;logo=python&amp;logoColor=60A5FA" alt="Python" />
+  <img src="https://img.shields.io/badge/pandas-0D1117?style=for-the-badge&amp;logo=pandas&amp;logoColor=A78BFA" alt="pandas" />
+  <img src="https://img.shields.io/badge/NumPy-0D1117?style=for-the-badge&amp;logo=numpy&amp;logoColor=60A5FA" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Matplotlib-0D1117?style=for-the-badge&amp;logoColor=A78BFA" alt="Matplotlib" />
+  <img src="https://img.shields.io/badge/Flask-0D1117?style=for-the-badge&amp;logo=flask&amp;logoColor=E2E8F0" alt="Flask" />
+  <img src="https://img.shields.io/badge/n8n-0D1117?style=for-the-badge&amp;logo=n8n&amp;logoColor=F472B6" alt="n8n" />
+  <img src="https://img.shields.io/badge/REST_APIs-0D1117?style=for-the-badge&amp;logo=fastapi&amp;logoColor=2DD4BF" alt="APIs REST" />
+  <img src="https://img.shields.io/badge/Git-0D1117?style=for-the-badge&amp;logo=git&amp;logoColor=FB923C" alt="Git" />
+  <img src="https://img.shields.io/badge/FastAPI-0D1117?style=for-the-badge&amp;logo=fastapi&amp;logoColor=009688" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Langfuse-0D1117?style=for-the-badge&amp;logoColor=A78BFA" alt="Langfuse" />
+  <img src="https://img.shields.io/badge/Postman-0D1117?style=for-the-badge&amp;logo=postman&amp;logoColor=FF6C37" alt="Postman" />
 </p>
 
+## O trabalho fica registrado
+
 <p align="center">
-  <a href="https://www.linkedin.com/in/thiaguinbn/">Me encontra no LinkedIn.</a>
+  <img src="./metrics.svg?v=2" width="100%" alt="Atividade pública no GitHub: repositórios, calendário de contribuições e linguagens. Data de atualização no cartão." />
 </p>
+
+<details>
+<summary><b>Por dentro dos fluxos — três animações de dados e IA</b></summary>
+
+<p><img src="./data-pipeline.svg" width="100%" alt="Pipeline animado de dados: CSV, pandas, Python e Matplotlib." /></p>
+
+<p><img src="./llm-review.svg" width="100%" alt="Ciclo animado de avaliação de respostas de IA, com referência ao Langfuse." /></p>
+
+<p><img src="./api-map.svg" width="100%" alt="Mapa animado de Postman, FastAPI, n8n, Langfuse e LLMs." /></p>
+
+</details>
