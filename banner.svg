@@ -1,33 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
-  <title id="title">Thiago Barbosa — IA, Dados e Automação</title>
-  <desc id="desc">Banner escuro com uma rede neural animada em azul e violeta.</desc>
-  <defs>
-    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#090E1C"/><stop offset="1" stop-color="#17142E"/></linearGradient>
-    <linearGradient id="accent"><stop stop-color="#38BDF8"/><stop offset="1" stop-color="#A78BFA"/></linearGradient>
-    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#94A3B8" stroke-opacity=".06"/></pattern>
-  </defs>
-  <rect x="1" y="1" width="1198" height="338" rx="24" fill="url(#bg)" stroke="#26324D"/>
-  <rect width="1200" height="340" rx="24" fill="url(#grid)"/>
-  <rect x="48" y="48" width="224" height="30" rx="15" fill="#152640" stroke="#244A6A"/>
-  <circle cx="65" cy="63" r="4" fill="#38BDF8"><animate attributeName="opacity" values="1;.35;1" dur="3s" repeatCount="indefinite"/></circle>
-  <text x="80" y="68" fill="#7DD3FC" font-family="monospace" font-size="12" letter-spacing="1.3">BUILDING WITH PURPOSE</text>
-  <text x="46" y="153" fill="#F8FAFC" font-family="Arial,sans-serif" font-size="56" font-weight="700" letter-spacing="-1.5">Thiago Barbosa</text>
-  <text x="49" y="200" fill="#CBD5E1" font-family="Arial,sans-serif" font-size="23">Inteligência Artificial · Dados · Automação</text>
-  <rect x="49" y="228" width="70" height="4" rx="2" fill="url(#accent)"><animate attributeName="width" values="70;170;70" dur="7s" repeatCount="indefinite"/></rect>
-  <text x="49" y="284" fill="#8094B4" font-family="monospace" font-size="15">@thiaguinbn</text>
-  <g fill="none" stroke="#52609B" stroke-width="1.5" opacity=".65">
-    <path d="M810 82L930 120 1050 68M810 82L930 222 1050 68M810 170L930 120 1050 170M810 170L930 222 1050 272M810 258L930 120 1050 272M810 258L930 222 1050 170M930 120L1050 272M930 222L1050 68"/>
-  </g>
-  <g fill="#101D36" stroke="#38BDF8" stroke-width="2">
-    <circle cx="810" cy="82" r="10"/><circle cx="810" cy="170" r="10"/><circle cx="810" cy="258" r="10"/>
-    <circle cx="930" cy="120" r="13" stroke="#818CF8"/><circle cx="930" cy="222" r="13" stroke="#818CF8"/>
-    <circle cx="1050" cy="68" r="10" stroke="#A78BFA"/><circle cx="1050" cy="170" r="10" stroke="#A78BFA"/><circle cx="1050" cy="272" r="10" stroke="#A78BFA"/>
-  </g>
-  <g fill="#7DD3FC">
-    <circle r="3"><animateMotion dur="4s" repeatCount="indefinite" path="M810 82L930 120L1050 170"/></circle>
-    <circle r="3" fill="#C4B5FD"><animateMotion dur="5s" repeatCount="indefinite" path="M810 258L930 222L1050 68"/></circle>
-    <circle r="3"><animateMotion dur="6s" repeatCount="indefinite" path="M810 170L930 120L1050 272"/></circle>
-  </g>
-  <circle cx="930" cy="120" r="21" fill="none" stroke="#818CF8" opacity=".3"><animate attributeName="r" values="18;32;18" dur="4s" repeatCount="indefinite"/><animate attributeName="opacity" values=".35;.05;.35" dur="4s" repeatCount="indefinite"/></circle>
-  <text x="814" y="316" fill="#69799B" font-family="monospace" font-size="11" letter-spacing="2">CONNECT · BUILD · IMPROVE</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330" role="img" aria-labelledby="title desc">
+<title id="title">Thiago Barbosa — caderno de projetos em IA e dados</title><desc id="desc">Caderno ilustrado com pontos de um gráfico e uma linha de tendência sendo desenhada. Animação decorativa.</desc>
+<defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".7" fill="#182D3E" opacity=".13"/></pattern></defs>
+<rect x="1" y="1" width="998" height="328" rx="14" fill="#F5F1E7" stroke="#D9D3C5"/>
+<rect x="1" y="1" width="998" height="328" rx="14" fill="url(#grid)"/><path d="M34 45H966M34 281H966" stroke="#C9C2B4"/><text x="34" y="31" fill="#182D3E" font-family="monospace" font-size="13" font-weight="normal" >THIAGUINBN / CADERNO DE PROJETOS</text><text x="856" y="31" fill="#182D3E" font-family="monospace" font-size="13" font-weight="normal" >VOL. 01</text><text x="34" y="123" fill="#182D3E" font-family="Arial,sans-serif" font-size="68" font-weight="bold" >Thiago</text><text x="34" y="194" fill="#182D3E" font-family="Arial,sans-serif" font-size="68" font-weight="bold" >Barbosa.</text><text x="38" y="242" fill="#182D3E" font-family="Arial,sans-serif" font-size="20" font-weight="normal" >Inteligência artificial, dados e automação.</text><text x="34" y="308" fill="#182D3E" font-family="monospace" font-size="13" font-weight="normal" >UNIFEI   /   NEXUS   /   PYTHON</text><text x="736" y="308" fill="#2F66D0" font-family="monospace" font-size="12" font-weight="normal" >UM PROJETO DE CADA VEZ.</text><g transform="translate(567 65) rotate(-3 190 100)"><rect x="7" y="7" width="388" height="190" rx="7" fill="#DAD4C8"/><rect width="388" height="190" rx="7" fill="#FFFDFA" stroke="#C9C2B4"/><text x="19" y="27" fill="#2F66D0" font-family="monospace" font-size="12" font-weight="normal" >observação → padrão → próxima pergunta</text><path d="M37 49V151H349" fill="none" stroke="#9AA6AC"/><circle cx="58" cy="128" r="4" fill="#2F66D0"/><circle cx="80" cy="134" r="4" fill="#2F66D0"/><circle cx="105" cy="109" r="4" fill="#2F66D0"/><circle cx="125" cy="118" r="4" fill="#2F66D0"/><circle cx="150" cy="94" r="4" fill="#2F66D0"/><circle cx="172" cy="105" r="4" fill="#2F66D0"/><circle cx="193" cy="81" r="4" fill="#2F66D0"/><circle cx="218" cy="87" r="4" fill="#2F66D0"/><circle cx="239" cy="65" r="4" fill="#2F66D0"/><circle cx="263" cy="74" r="4" fill="#2F66D0"/><circle cx="288" cy="45" r="4" fill="#2F66D0"/><circle cx="317" cy="53" r="4" fill="#2F66D0"/><path d="M48 141L330 46" fill="none" stroke="#D96A43" stroke-width="2" stroke-dasharray="300" stroke-dashoffset="0"><animate attributeName="stroke-dashoffset" values="300;0;0;300" keyTimes="0;.45;.85;1" dur="8s" repeatCount="indefinite"/></path><text x="39" y="176" fill="#6B7478" font-family="monospace" font-size="11" font-weight="normal" >arquivo: ideias_em_andamento.py</text></g><g transform="translate(904 213) rotate(10)"><rect width="56" height="48" rx="3" fill="#EBCB64"/><text x="11" y="31" fill="#182D3E" font-family="monospace" font-size="21" font-weight="normal" >{ }</text><animateTransform attributeName="transform" type="translate" values="904 213;904 209;904 213" dur="5s" repeatCount="indefinite"/></g></svg>

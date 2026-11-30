@@ -1,33 +1,37 @@
 <p align="center">
-  <img src="./banner.svg" width="100%" alt="Thiago Barbosa — Inteligência Artificial, Dados e Automação. Rede neural animada em azul e violeta." />
+  <img src="./banner.svg?v=2" width="100%" alt="Thiago Barbosa — caderno de projetos em inteligência artificial, dados e automação. Um gráfico ganha forma no canto da página." />
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/thiaguinbn/"><img src="https://img.shields.io/badge/LinkedIn-Conecte%20comigo-2563EB?style=for-the-badge" alt="Conecte comigo no LinkedIn" /></a>
-  <a href="https://github.com/thiaguinbn?tab=repositories"><img src="https://img.shields.io/badge/Portf%C3%B3lio-Ver%20projetos-8B5CF6?style=for-the-badge" alt="Ver meus repositórios" /></a>
+  <a href="https://www.linkedin.com/in/thiaguinbn/">LinkedIn</a> &nbsp; / &nbsp;
+  <a href="https://github.com/thiaguinbn?tab=repositories">Repositórios</a>
 </p>
 
-<h1 align="center">Transformando dados e conversas em soluções.</h1>
+Estudo **Ciência de Dados na UNIFEI**, trabalho como **estagiário em IA e CX** e sou cofundador da **Nexus**.
+
+No estágio, testo respostas de assistentes e ajusto prompts a partir dos erros que encontro. Na Nexus, trabalho com automação de atendimento e integrações. Por aqui, registro os projetos e os estudos que faço no caminho para **Engenharia de IA e Dados**.
+
+## Do arquivo à análise
 
 <p align="center">
-  Estudante de Ciência de Dados na <b>UNIFEI</b> · Estagiário em IA e CX · Cofundador da <b>Nexus</b><br />
-  Construindo minha trajetória em <b>Engenharia de IA e Dados</b>.
+  <img src="./data-pipeline.svg" width="100%" alt="Pipeline animado: arquivos CSV seguem pelas etapas de organizar com pandas, explorar com Python e visualizar com Matplotlib." />
 </p>
+
+Pratico análise exploratória com **Python, pandas, NumPy e Matplotlib**. Também tenho experiência de pesquisa com dados eleitorais do TSE.
+
+## Da resposta ao próximo teste
 
 <p align="center">
-  <img src="./terminal.svg" width="780" alt="Terminal animado: avaliar respostas de IA, conectar APIs, automatizar atendimento e explorar dados com Python." />
+  <img src="./llm-review.svg" width="100%" alt="Ciclo animado de avaliação de IA: observar, comparar, ajustar e testar. Uma mensagem de exemplo passa por contexto, conteúdo e tom, com referência ao Langfuse." />
 </p>
 
-## Sobre mim
+Meu foco em IA está em **avaliação de respostas, engenharia de prompts, intenção e contexto**. Nos estudos, estou aprofundando avaliação de LLMs, fundamentos de RAG e engenharia de dados.
 
-Sou Thiago Barbosa Nepomuceno. Meu interesse está no encontro entre **inteligência artificial, dados e produtos úteis**: entender um problema, conectar ferramentas e melhorar a experiência de quem usa a solução.
+## Ferramentas que uso
 
-- **IA aplicada:** testo respostas de assistentes, identifico lacunas e refino prompts por intenção, contexto e tom de atendimento.
-- **Automação:** desenvolvo fluxos com n8n, integrações de APIs e soluções de atendimento pelo WhatsApp na Nexus.
-- **Dados:** pratico coleta, tratamento, análise e visualização com Python; também tenho experiência de pesquisa com dados eleitorais do TSE.
-- **Próximos estudos:** aprofundar avaliação de LLMs, fundamentos de RAG e engenharia de dados.
-
-## Tecnologias e ferramentas
+<p align="center">
+  <img src="./api-map.svg" width="100%" alt="Mapa animado de ferramentas: um pequeno trem liga Postman, FastAPI, n8n e integrações, enquanto outra rota conecta Langfuse e LLMs. Rotas ilustrativas." />
+</p>
 
 <p>
   <img src="https://img.shields.io/badge/Python-0D1117?style=for-the-badge&amp;logo=python&amp;logoColor=60A5FA" alt="Python" />
@@ -41,8 +45,6 @@ Sou Thiago Barbosa Nepomuceno. Meu interesse está no encontro entre **inteligê
   <img src="https://img.shields.io/badge/Langfuse-0D1117?style=for-the-badge&amp;logoColor=A78BFA" alt="Langfuse" />
   <img src="https://img.shields.io/badge/Postman-0D1117?style=for-the-badge&amp;logo=postman&amp;logoColor=FF6C37" alt="Postman" />
 </p>
-
-**No dia a dia:** engenharia de prompts · avaliação de respostas · atendimento com IA · automação de processos · análise exploratória de dados.
 
 ## Projetos em destaque
 
@@ -63,13 +65,12 @@ Os projetos introdutórios usam bases fictícias e foram desenvolvidos com assis
 
 </details>
 
-## Atividade no GitHub
+## Registro de bordo
 
 <p align="center">
-  <img src="./metrics.svg" width="100%" alt="Métricas públicas do GitHub e calendário de contribuições. A data da última atualização aparece no cartão." />
+  <img src="./metrics.svg?v=2" width="100%" alt="Métricas públicas do GitHub: repositórios, estrelas, seguidores, calendário de contribuições e linguagens. Data de atualização no cartão." />
 </p>
 
 <p align="center">
-  <b>Vamos conversar sobre IA, dados e automação?</b><br />
-  <a href="https://www.linkedin.com/in/thiaguinbn/">LinkedIn</a> · <a href="https://github.com/thiaguinbn?tab=repositories">Meus projetos</a>
+  <a href="https://www.linkedin.com/in/thiaguinbn/">Me encontra no LinkedIn.</a>
 </p>
