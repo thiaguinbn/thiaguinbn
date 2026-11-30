@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="390" viewBox="0 0 1100 390" role="img" aria-labelledby="title desc">
+<title id="title">EU FAÇO ACONTECER — Thiago Barbosa</title>
+<desc id="desc">Cartaz tipográfico preto e laranja, com a frase EU FAÇO ACONTECER e um traço em movimento. IA, dados e automação.</desc>
+<rect width="1100" height="390" fill="#0C0E10"/>
+<path d="M38 64H1062" stroke="#373A3D"/>
+<text x="38" y="38" fill="#F2F1EC" font-family="monospace" font-size="16" letter-spacing="1">THIAGO BARBOSA</text>
+<text x="1062" y="38" text-anchor="end" fill="#969A9C" font-family="monospace" font-size="13">@THIAGUINBN</text>
+<text x="31" y="177" fill="#F2F1EC" font-family="Impact,Arial Black,Arial,sans-serif" font-size="112" font-weight="900" letter-spacing="-3">EU FAÇO</text>
+<text x="31" y="289" fill="#FF6B35" font-family="Impact,Arial Black,Arial,sans-serif" font-size="112" font-weight="900" letter-spacing="-3">ACONTECER</text>
+<path d="M40 326H1060" stroke="#373A3D" stroke-width="2"/>
+<path d="M40 326H178" stroke="#FF6B35" stroke-width="3"><animate attributeName="d" values="M40 326H178;M922 326H1060;M40 326H178" dur="9s" repeatCount="indefinite"/></path>
+<text x="38" y="363" fill="#A6AAAB" font-family="monospace" font-size="14" letter-spacing="1">IA + DADOS + AUTOMAÇÃO</text>
+<g transform="translate(955 177)"><path d="M-39 0H39M12-27L39 0 12 27" fill="none" stroke="#FF6B35" stroke-width="7" stroke-linecap="square"/><animateTransform attributeName="transform" type="translate" values="940 177;960 177;940 177" dur="4s" repeatCount="indefinite"/></g>
+<text x="1062" y="363" text-anchor="end" fill="#969A9C" font-family="monospace" font-size="14">UNIFEI / NEXUS</text>
+</svg>
