@@ -11,7 +11,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 USER = "thiaguinbn"
-COLORS = {"Python": "#2F66D0", "TypeScript": "#2F6656", "JavaScript": "#A67B23", "HTML": "#D96A43", "CSS": "#AA5870"}
+COLORS = {"Python": "#FF6B35", "TypeScript": "#FF6B35", "JavaScript": "#DDAA53", "HTML": "#E77F48", "CSS": "#48C8D2"}
 
 
 def request(path, payload=None):
@@ -60,26 +60,26 @@ def render(data):
     svg = ['<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="365" viewBox="0 0 1000 365" role="img" aria-labelledby="title desc">',
            '<title id="title">Atividade pública no GitHub</title>',
            '<desc id="desc">Métricas públicas e calendário de contribuições. Linguagens medidas em bytes de código, não em habilidade.</desc>',
-           '<rect x="1" y="1" width="998" height="363" rx="18" fill="#F5F1E7" stroke="#D9D3C5"/>',
+           '<rect x="1" y="1" width="998" height="363" rx="18" fill="#0C0E10" stroke="#344347"/>',
            '<g font-family="Arial,sans-serif">',
-           '<text x="30" y="39" fill="#182D3E" font-size="20" font-weight="bold">Registro de bordo</text>',
-           f'<text x="30" y="61" fill="#647580" font-size="11">Atualizado em {e(data["updated"])}</text>']
+           '<text x="30" y="39" fill="#EEECE4" font-size="20" font-weight="bold">Registro de bordo</text>',
+           f'<text x="30" y="61" fill="#96AAB0" font-size="11">Atualizado em {e(data["updated"])}</text>']
     values = [(data["repos"], "repositórios próprios"), (data["stars"], "estrelas recebidas"),
               (data["followers"], "seguidores"), (data["calendar"]["totalContributions"], "contribuições · 12 meses")]
     for i, (value, label) in enumerate(values):
         x = 30 + i * 240
-        svg.extend([f'<text x="{x}" y="111" fill="#2F66D0" font-size="32" font-weight="bold">{e(value)}</text>',
-                    f'<text x="{x}" y="133" fill="#647580" font-size="12">{e(label)}</text>'])
-    svg.append('<text x="30" y="170" fill="#182D3E" font-size="12">Calendário de contribuições</text>')
-    levels = {"NONE": "#E2DDD3", "FIRST_QUARTILE": "#B4C4AC", "SECOND_QUARTILE": "#719B83", "THIRD_QUARTILE": "#4B8970", "FOURTH_QUARTILE": "#2F6656"}
+        svg.extend([f'<text x="{x}" y="111" fill="#FF6B35" font-size="32" font-weight="bold">{e(value)}</text>',
+                    f'<text x="{x}" y="133" fill="#96AAB0" font-size="12">{e(label)}</text>'])
+    svg.append('<text x="30" y="170" fill="#EEECE4" font-size="12">Calendário de contribuições</text>')
+    levels = {"NONE": "#192428", "FIRST_QUARTILE": "#443127", "SECOND_QUARTILE": "#85422D", "THIRD_QUARTILE": "#C5502B", "FOURTH_QUARTILE": "#FF6B35"}
     for wi, week in enumerate(data["calendar"]["weeks"][-53:]):
         for day in week["contributionDays"]:
             from datetime import date
             weekday = (date.fromisoformat(day["date"]).weekday() + 1) % 7
             x, y = 30 + wi * 17, 184 + weekday * 13
-            color = levels.get(day.get("contributionLevel"), "#E2DDD3")
+            color = levels.get(day.get("contributionLevel"), "#192428")
             svg.append(f'<rect x="{x}" y="{y}" width="13" height="9" rx="2" fill="{color}"><title>{e(day["date"])}: {int(day["contributionCount"])} contribuições</title></rect>')
-    svg.append('<text x="30" y="298" fill="#182D3E" font-size="12">Linguagens em repositórios públicos · bytes de código</text>')
+    svg.append('<text x="30" y="298" fill="#EEECE4" font-size="12">Linguagens em repositórios públicos · bytes de código</text>')
     ordered = sorted(data["languages"].items(), key=lambda pair: (-pair[1], pair[0]))
     top = ordered[:4]
     rest = sum(value for _, value in ordered[4:])
@@ -89,11 +89,11 @@ def render(data):
     cursor = 30
     for i, (language, value) in enumerate(top):
         width = 900 * value / total if total else 0
-        color = COLORS.get(language, "#647580")
+        color = COLORS.get(language, "#96AAB0")
         svg.append(f'<rect x="{cursor:.2f}" y="310" width="{width:.2f}" height="7" fill="{color}"/>')
         svg.append(f'<text x="{30+i*185}" y="340" fill="{color}" font-size="11">{e(language)} {value/total:.1%}</text>')
         cursor += width
-    svg.extend(['<circle cx="955" cy="35" r="4" fill="#4B8970"><animate attributeName="opacity" values="1;.25;1" dur="3s" repeatCount="indefinite"/></circle>', '</g></svg>'])
+    svg.extend(['<circle cx="955" cy="35" r="4" fill="#C5502B"><animate attributeName="opacity" values="1;.25;1" dur="3s" repeatCount="indefinite"/></circle>', '</g></svg>'])
     return "\n".join(svg)
 
 

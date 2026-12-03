@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./eu-faco-acontecer.svg" width="100%" alt="EU FAÇO ACONTECER — Thiago Barbosa. IA, dados e automação." />
+  <img src="./eu-faco-acontecer.svg?v=tech1" width="100%" alt="EU FAÇO ACONTECER — Thiago Barbosa. IA, dados e automação." />
 </p>
 
 **Sou o Thiago. IA, dados e automação.**
@@ -9,6 +9,11 @@ Meu jeito de aprender é construir. Testo, erro, ajusto e coloco para rodar.
 Estudo **Ciência de Dados na UNIFEI**, sou **estagiário em IA e CX** e cofundador da **Nexus**. Quero seguir em **Engenharia de IA e Dados**. Os projetos aqui mostram esse caminho na prática.
 
 [LinkedIn](https://www.linkedin.com/in/thiaguinbn/) · [Meus repositórios](https://github.com/thiaguinbn?tab=repositories)
+
+
+<p align="center">
+  <img src="./pixel-workbench.svg" width="100%" alt="Minha bancada em pixel art: CSV, Python, gráficos e um pato de borracha, com animações." />
+</p>
 
 ## Onde eu coloco a mão
 
@@ -35,6 +40,11 @@ Os projetos introdutórios usam bases fictícias e foram desenvolvidos com assis
 
 </details>
 
+
+<p align="center">
+  <img src="./tech-console.svg" width="100%" alt="Console tech animado com Python, FastAPI, n8n, Langfuse, Postman e um ciclo de avaliação de IA." />
+</p>
+
 ## Ferramentas que uso
 
 <p>
@@ -54,7 +64,11 @@ Os projetos introdutórios usam bases fictícias e foram desenvolvidos com assis
 ## O trabalho fica registrado
 
 <p align="center">
-  <img src="./metrics.svg?v=2" width="100%" alt="Atividade pública no GitHub: repositórios, calendário de contribuições e linguagens. Data de atualização no cartão." />
+  <img src="./metrics.svg?v=tech1" width="100%" alt="Atividade pública no GitHub: repositórios, calendário de contribuições e linguagens. Data de atualização no cartão." />
+</p>
+
+<p align="center">
+  <img src="./contributions.svg" width="100%" alt="Cobrinha percorrendo minhas contribuições reais no GitHub, atualizada diariamente." />
 </p>
 
 <details>
