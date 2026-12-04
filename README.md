@@ -25,7 +25,7 @@ Estudo **Ciência de Dados na UNIFEI**, sou **estagiário em IA e CX** e cofunda
 | Projeto | Problema | Ferramentas | Entrega no repositório |
 | :--- | :--- | :--- | :--- |
 | [Nexus — atendimento com IA e APIs](https://github.com/thiaguinbn/nexus-fastapi-n8n-automacao-whatsapp) | Organizar automação de WhatsApp para múltiplas empresas. | Python · FastAPI · n8n · Gemini · PostgreSQL · Redis | API, agente LLM, contexto por empresa, memória de conversa, webhooks, filas e workers. **Em desenvolvimento; ativação depende de configuração e testes das integrações.** |
-| [API REST de livros](https://github.com/thiaguinbn/python-flask-api-rest-livros) | Expor operações de cadastro e consulta de livros por HTTP. | Python · Flask · JSON | **5 operações HTTP** de listagem, consulta, criação, atualização e exclusão. Dados em memória; exercício de backend. |
+| [Support Eval API — avaliação de respostas de IA](https://github.com/thiaguinbn/support-eval-api) | Detectar regressões em respostas de atendimento após mudanças de prompt. | Python · FastAPI · Pydantic · OpenAPI | Avaliação individual e em lote de até **100 casos**, com regras explícitas, resumo de latências e estimativa de custos. Inclui testes automatizados e benchmark com dados fictícios; avaliação lexical, com revisão humana para sentido e contexto. |
 | [Indicadores de atendimento e CX](https://github.com/thiaguinbn/python-pandas-indicadores-atendimento-cx) | Comparar tempo de resposta, resolução e satisfação por canal. | Python · pandas · Matplotlib | **36 registros fictícios, 4 perguntas e 3 gráficos.** 27 registros marcados como resolvidos (75% da base de estudo). |
 
 Os resultados dos projetos de dados descrevem **bases fictícias de estudo**. Não representam ganhos de uma operação real.
@@ -87,4 +87,5 @@ Os projetos introdutórios foram desenvolvidos com assistência de IA para estud
 <p><img src="./api-map.svg" width="100%" alt="Mapa animado de Postman, FastAPI, n8n, Langfuse e LLMs." /></p>
 
 </details>
+
 
